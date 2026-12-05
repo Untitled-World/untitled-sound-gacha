@@ -1,0 +1,27 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4125056705911263206
+  },
+  "m_Name": "SoundBundleBuildData",
+  "acfFile": "",
+  "acbFiles": [
+    {
+      "formatType": 0,
+      "assetBundleFileName": "011021_akito01.acb.bytes",
+      "cueSheetName": "011021_akito01",
+      "spilitFileNum": 0
+    },
+    {
+      "formatType": 0,
+      "assetBundleFileName": "res011_no021.acb.bytes",
+      "cueSheetName": "res011_no021",
+      "spilitFileNum": 0
+    }
+  ]
+}
