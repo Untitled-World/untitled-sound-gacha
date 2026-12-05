@@ -7,5 +7,5 @@
   "keyType": "bundle-name",
   "urlTemplate": "https://untitled-world.github.io/untitled-sound-gacha/{path}",
   "deliveryBaseUrl": "https://untitled-world.github.io/untitled-sound-gacha/",
-  "status": "planned"
+  "status": "ready"
 }
